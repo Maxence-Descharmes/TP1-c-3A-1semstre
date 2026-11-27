@@ -123,10 +123,18 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="auteur.h" />
     <ClInclude Include="date.h" />
+    <ClInclude Include="emprunt.h" />
+    <ClInclude Include="lecteur.h" />
+    <ClInclude Include="livre.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="auteur.cpp" />
     <ClCompile Include="date.cpp" />
+    <ClCompile Include="emprunt.cpp" />
+    <ClCompile Include="lecteur.cpp" />
+    <ClCompile Include="livre.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

@@ -1,13 +1,13 @@
 #include "date.h"
 
 Date::Date(double year, int month, int day): year_(year), month_(month), day_(day) {
-	if(isDate(month,day) != true){
+	if(isDate(month_,day_) != true){
 		throw std::invalid_argument("Invalid date: " + std::to_string(month) + "/" + std::to_string(day));
 	}
 }
 
 
-bool Date::isDate(int month, int day){
+bool isDate(int month, int day){
 
 	if ((day < 1) || (day >31)){
 		return false;
