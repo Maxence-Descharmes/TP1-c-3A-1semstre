@@ -5,13 +5,18 @@
 #include <vector>
 class Livre{
 	public:
-		Livre(std::string titre, Auteur auteur, std::string langue, std::string genre, int isbn, Date date_publication);
+		Livre(std::string& titre, Auteur& auteur, std::string& langue, std::string& genre, int isbn, Date& date_publication);
 		std::string getTitre() const;
-		Auteur getAuteur();
+		Auteur getAuteur() const;
 		std::string getLangue() const;
 		std::string getGenre() const;
-		int getIsbn();
-		Date getDate();
+		std::vector<std::string> getListeEmprunteurs();
+		int getIsbn() const;
+		Date getDate() const;
+		bool getDisponible() const;
+
+		void changeDisponible(bool changement);
+		void ajoutEmprunteur(std::string id_lecteur);
 	private:
 		std::string titre_;
 		Auteur auteur_;
@@ -19,5 +24,6 @@ class Livre{
 		std::string genre_;
 		int isbn_;
 		Date date_publication_;
-		std::vector<int> liste_id_emprunteurs_;
+		std::vector<std::string> liste_id_emprunteurs_;
+		bool disponible_;
 };

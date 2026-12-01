@@ -3,7 +3,7 @@
 
 class Emprunt {
 	public:
-		Emprunt(Date date_emprunt, int isbn_livre, std::string id_lec);
+		Emprunt(Date& date_emprunt, int isbn_livre, std::string& id_lec);
 		Date getDateemprunt();
 		int getIsbnlivre();
 		std::string getIdlec();

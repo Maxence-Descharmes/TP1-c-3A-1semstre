@@ -3,7 +3,7 @@
 
 class Auteur {
 	public:
-		Auteur(int id_num, std::string nom, std::string prenom,Date date_naissance);
+		Auteur(int id_num, std::string &nom, std::string& prenom,Date& date_naissance);
 		int getId();
 		std::string getNom() const;
 		std::string getPrenom() const;
